@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Little Racer - Baby Birthday</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- COVER -->
+<section class="opening" id="cover">
+
+    <div class="checkered top-flag">🏁</div>
+
+    <p class="small-title">YOU ARE INVITED TO</p>
+  <h2 class="hbd-title">HBD Reyhan! 🎂</h2>
+
+    <h1>Little Racer</h1>
+<img
+    src="images/mobil-merah.png"
+    alt="Mobil balap merah"
+    class="race-car-image"
+>
+
+    <p class="subtitle">A Special Birthday Celebration</p>
+
+    <div class="cover-date">
+        <span>🏁</span>
+        <span>JUNE 03, 2027</span>
+        <span>🏁</span>
+    </div>
+
+    <button class="open-button" onclick="openInvitation()">
+        Open Invitation ♡
+    </button>
+
+    <div class="checkered bottom-flag">🏁</div>
+
+</section>
+
+
+<!-- MAIN INVITATION -->
+<main id="invitation" class="invitation-content" hidden>
+
+    <button class="back-button" onclick="closeInvitation()">
+        ← Kembali
+    </button>
+
+
+    <!-- COUNTDOWN -->
+    <section class="countdown-section" id="countdown">
+
+        <p class="section-label">THE RACE BEGINS IN</p>
+        <h2>Countdown to Birthday</h2>
+
+        <div class="countdown-container">
+            <div class="countdown-box">
+                <span id="days">00</span>
+                <small>Days</small>
+            </div>
+
+            <div class="countdown-box">
+                <span id="hours">00</span>
+                <small>Hours</small>
+            </div>
+
+            <div class="countdown-box">
+                <span id="minutes">00</span>
+                <small>Minutes</small>
+            </div>
+
+            <div class="countdown-box">
+                <span id="seconds">00</span>
+                <small>Seconds</small>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- GREETING -->
+    <section class="greeting-section" id="greeting">
+
+        <p class="section-label">OUR LITTLE CHAMPION</p>
+
+        <h2>Happy Birthday!</h2>
+      <img src="images/foto-reyhan.jpg" alt="Foto Reyhan" class="champion-photo">
+
+        <div class="section-car">🏎️</div>
+
+        <p>
+            Hari istimewa untuk merayakan
+            bertambahnya usia jagoan kecil kami.
+
+            Semoga hari ini dipenuhi
+            kebahagiaan, tawa, dan kenangan indah.
+        </p>
+
+    </section>
+
+
+    <!-- PARENTS -->
+    <section class="parents-section" id="parents">
+
+        <p class="section-label">WITH LOVE</p>
+
+        <h2>Lots of Love</h2>
+
+        <p>
+            Dengan penuh kebahagiaan,
+            kami mengundang keluarga dan teman
+            untuk hadir di perayaan ulang tahun
+            putra kecil kami.
+        </p>
+
+        <div class="parents-card">
+            <h3>REYHAN</h3>
+            <p>Putra pertama dari</p>
+            <h3>ADIT & SYALWA</h3>
+        </div>
+
+    </section>
+
+
+    <!-- GALLERY -->
+    <section class="gallery-section" id="gallery">
+
+        <p class="section-label">OUR LITTLE CHAMPION</p>
+
+        <h2>Birthday Gallery</h2>
+
+        <div class="gallery-container">
+            <div class="gallery-photo">
+                <img src="images/foto1.jpg" alt="Foto 1">
+            </div>
+
+            <div class="gallery-photo">
+                <img src="images/foto2.jpg" alt="Foto 2">
+            </div>
+
+            <div class="gallery-photo">
+                <img src="images/foto3.jpg" alt="Foto 3">
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- WISHES -->
+    <section class="wishes-section" id="wishes">
+
+        <p class="section-label">SPECIAL WISHES</p>
+
+        <h2>Dear Little Racer</h2>
+
+        <p>
+            Semoga selalu tumbuh sehat,
+            bahagia, dan dikelilingi kasih sayang.
+
+            Teruslah menjadi anak hebat
+            yang membawa kebahagiaan
+            bagi semua orang.
+        </p>
+
+    </section>
+
+
+    <!-- LOCATION -->
+<section class="location-section" id="location">
+
+    <p class="section-label">LET'S CELEBRATE</p>
+
+    <h2>Birthday Location</h2>
+
+    <div class="location-card">
+        <div class="location-icon">📍</div>
+
+        <h3>Birthday Party</h3>
+
+        <p class="location-name">Kediaman Keluarga Reyhan</p>
+
+        <p class="location-address">
+            Jl. Belakang Masjid Jami,<br>
+            Gg. Sukuri
+        </p>
+
+        <a href="https://maps.app.goo.gl/KDCHW6K3Yqb1Ky8h7"
+           target="_blank"
+           class="location-button">
+            Open Google Maps ↗
+        </a>
+    </div>
+
+</section>
+
+    <!-- CLOSING -->
+    <section class="closing-section" id="closing">
+
+        <div class="closing-car">🏎️</div>
+
+        <h2>See You at the Finish Line!</h2>
+
+        <p>
+            Thank you for being part
+            of our little champion's special day.
+        </p>
+
+        <div class="checkered">🏁</div>
+
+        <p class="studio-name">Made with love by N.A.S. Studio</p>
+
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>

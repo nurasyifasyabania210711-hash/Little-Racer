@@ -1,0 +1,719 @@
+
+:root {
+    --red: #D92F32;
+    --red-dark: #A91F25;
+    --black: #252525;
+    --white: #FFFDF8;
+    --yellow: #FFD34E;
+    --gray: #777777;
+    --cream: #FFF5E9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: var(--cream);
+    color: var(--black);
+    overflow-x: hidden;
+}
+
+h1, h2, h3 {
+    font-family: 'Fredoka', sans-serif;
+}
+
+section {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+/* COVER */
+.opening {
+    min-height: 100vh;
+    height: 100svh;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #F8F3EB;
+    color: #292727;
+    position: relative;
+    overflow: hidden;
+}
+
+.opening::before,
+.opening::after {
+    content: "";
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    border: 20px solid rgba(143, 48, 53, 0.07);
+    border-radius: 50%;
+}
+
+.opening::before {
+    top: -70px;
+    left: -70px;
+}
+
+.opening::after {
+    bottom: -80px;
+    right: -60px;
+}
+
+.small-title,
+.section-label {
+    font-size: 12px;
+    font/* LITTLE RACER CHARACTER */
+
+.race-car {
+    position: relative;
+    width: 260px;
+    height: 150px;
+    margin: 55px auto 35px;
+    animation: carBounce 2.5s ease-in-out infinite;
+}
+
+/* BODY */
+.car-body {
+    position: absolute;
+    bottom: 15px;
+    width: 100%;
+    height: 90px;
+    background: linear-gradient(
+        180deg,
+        #ff6969 0%,
+        #ed2028 45%,
+        #a90013 100%
+    );
+    border: 4px solid #8c1018;
+    border-radius: 55px 65px 30px 30px;
+    box-shadow: 0 12px 15px rgba(0,0,0,0.25);
+    z-index: 2;
+}
+
+/* WINDSHIELD */
+.windshield {
+    position: absolute;
+    width: 125px;
+    height: 58px;
+    background: linear-gradient(
+        135deg,
+        #e9faff,
+        #79b9d5
+    );
+    border: 4px solid #8c1018;
+    border-radius: 65px 65px 15px 15px;
+    top: 10px;
+    left: 67px;
+    z-index: 3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 17px;
+}
+
+/* EYES */
+.eye {
+    width: 22px;
+    height: 29px;
+    background: white;
+    border: 2px solid #333;
+    border-radius: 50%;
+    position: relative;
+}
+
+.eye::after {
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 15px;
+    background: #2477b9;
+    border-radius: 50%;
+    top: 7px;
+    left: 5px;
+}
+
+/* NUMBER */
+.car-number {
+    position: absolute;
+    right: 25px;
+    top: 22px;
+    color: white;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    text-shadow: 2px 2px #a90013;
+}
+
+/* HEADLIGHTS */
+.headlight {
+    position: absolute;
+    width: 30px;
+    height: 17px;
+    background: #fff5b5;
+    border: 2px solid #f7c84a;
+    border-radius: 50%;
+    bottom: 42px;
+}
+
+.left-light {
+    left: 12px;
+}
+
+.right-light {
+    right: 12px;
+}
+
+/* SMILE */
+.car-mouth {
+    position: absolute;
+    width: 85px;
+    height: 23px;
+    background: #4c0808;
+    border-radius: 8px 8px 35px 35px;
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    overflow: hidden;
+}
+
+.smile {
+    width: 65px;
+    height: 10px;
+    background: white;
+    border-radius: 0 0 30px 30px;
+    margin: 0 auto;
+}
+
+/* SPOILER */
+.spoiler {
+    position: absolute;
+    width: 95px;
+    height: 12px;
+    background: #a90013;
+    border: 3px solid #710b12;
+    border-radius: 5px;
+    top: 12px;
+    right: 0;
+    transform: rotate(-8deg);
+}
+
+/* WHEELS */
+.car-wheel {
+    position: absolute;
+    width: 53px;
+    height: 53px;
+    background: #202020;
+    border: 7px solid #555;
+    border-radius: 50%;
+    bottom: 0;
+    z-index: 4;
+}
+
+.car-wheel::after {
+    content: "";
+    position: absolute;
+    width: 19px;
+    height: 19px;
+    background: #c9c9c9;
+    border-radius: 50%;
+    top: 10px;
+    left: 10px;
+}
+
+.wheel-left {
+    left: 30px;
+}
+
+.wheel-right {
+    right: 30px;
+}-weight: 900;
+    letter-spacing: 3px;
+}
+
+.opening h1 {
+    color: #D92F32;
+    text-shadow: 4px 4px 0 #252525;
+}
+
+.subtitle {
+    font-size: 15px;
+    margin: 18px 0;
+}
+
+.top-flag {
+    position: absolute;
+    top: 25px;
+}
+
+.bottom-flag {
+    position: absolute;
+    bottom: 25px;
+}
+
+/* RACE CAR CHARACTER */
+
+.race-car {
+    width: 220px;
+    height: 90px;
+    background: linear-gradient(
+        180deg,
+        #FF5757,
+        #C91F27
+    );
+    border: 4px solid var(--red-dark);
+    border-radius: 65px 75px 22px 22px;
+    position: relative;
+    margin: 35px 0 15px;
+    box-shadow: 0 13px 0 rgba(0,0,0,0.18);
+    animation: carBounce 2.5s ease-in-out infinite;
+}
+
+.race-car::before {
+    content: "";
+    position: absolute;
+    width: 95px;
+    height: 38px;
+    background: #BDE6F5;
+    border: 4px solid var(--red-dark);
+    border-radius: 55px 55px 5px 5px;
+    top: -34px;
+    left: 58px;
+}
+
+.car-window {
+    position: absolute;
+    top: -20px;
+    left: 88px;
+    display: flex;
+    gap: 14px;
+    z-index: 2;
+}
+
+.eye {
+    color: #202020;
+    background: white;
+    border: 2px solid #333;
+    border-radius: 50%;
+    width: 14px;
+    height: 19px;
+    font-size: 8px;
+    text-align: center;
+    line-height: 14px;
+}
+
+.car-number {
+    position: absolute;
+    right: 45px;
+    top: 25px;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: white;
+    text-shadow: 2px 2px var(--red-dark);
+}
+
+.car-wheel {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #222;
+    border: 7px solid #555;
+    position: absolute;
+    bottom: -23px;
+}
+
+.car-wheel::after {
+    content: "";
+    width: 15px;
+    height: 15px;
+    background: #DDD;
+    border-radius: 50%;
+    position: absolute;
+    top: 9px;
+    left: 9px;
+}
+
+.wheel-left {
+    left: 25px;
+}
+
+.wheel-right {
+    right: 25px;
+}
+
+@keyframes carBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* DATE */
+
+.cover-date {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--yellow);
+    color: var(--black);
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-weight: 900;
+    margin: 18px 0;
+}
+
+/* BUTTON */
+
+.open-button,
+.back-button {
+    border: none;
+    border-radius: 30px;
+    padding: 14px 28px;
+    background: var(--yellow);
+    color: var(--black);
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.open-button:hover,
+.back-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 15px rgba(0,0,0,0.2);
+}
+
+/* MAIN INVITATION */
+
+.invitation-content {
+    animation: fadeIn 0.8s ease;
+}
+
+.invitation-content[hidden] {
+    display: none;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.back-button {
+    display: block;
+    margin: 20px auto;
+    background: var(--red);
+    color: white;
+}
+
+/* COUNTDOWN */
+
+.countdown-section {
+    background: var(--black);
+    color: white;
+}
+
+.countdown-section h2,
+.greeting-section h2,
+.parents-section h2,
+.gallery-section h2,
+.wishes-section h2,
+.location-section h2 {
+    font-size: 34px;
+    margin: 12px 0 25px;
+}
+
+.countdown-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.countdown-box {
+    width: 75px;
+    background: var(--red);
+    border-radius: 14px;
+    padding: 15px 5px;
+    animation: carBounce 3s ease-in-out infinite;
+}
+
+.countdown-box span {
+    display: block;
+    font-size: 26px;
+    font-weight: 900;
+    font-family: 'Fredoka', sans-serif;
+}
+
+.countdown-box small {
+    font-size: 11px;
+}
+
+/* GREETING */
+
+.greeting-section {
+    background: var(--white);
+}
+
+.section-car {
+    font-size: 75px;
+    margin: 20px;
+    animation: carBounce 2s infinite;
+}
+
+.greeting-section p:last-child,
+.parents-section > p:last-of-type,
+.wishes-section p:last-child {
+    max-width: 480px;
+    margin: 0 auto;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+/* PARENTS */
+
+.parents-section {
+    background: var(--yellow);
+}
+
+.parents-card {
+    max-width: 350px;
+    margin: 30px auto 0;
+    padding: 25px;
+    border-radius: 20px;
+    background: var(--white);
+}
+
+.parents-card h3 {
+    color: var(--red);
+    margin: 8px;
+}
+
+/* GALLERY */
+
+.gallery-section {
+    background: var(--white);
+}
+
+.gallery-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.gallery-photo {
+    width: 140px;
+    height: 170px;
+    overflow: hidden;
+    border-radius: 15px;
+    border: 4px solid var(--red);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.gallery-photo:hover {
+    transform: translateY(-7px);
+}
+
+.gallery-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* WISHES */
+
+.wishes-section {
+    background: var(--red);
+    color: white;
+}
+
+.wishes-section .section-label {
+    color: var(--yellow);
+}
+
+/* LOCATION */
+
+.location-section {
+    background: var(--cream);
+}
+
+.location-card {
+    max-width: 380px;
+    margin: auto;
+    background: white;
+    padding: 30px 20px;
+    border-radius: 22px;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+}
+
+.location-icon {
+    font-size: 40px;
+}
+
+.location-name {
+    font-weight: 900;
+    margin: 12px 0 5px;
+}
+
+.location-address {
+    color: var(--gray);
+    margin-bottom: 22px;
+}
+
+.location-button {
+    display: inline-block;
+    padding: 12px 22px;
+    background: var(--red);
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 800;
+}
+
+/* CLOSING */
+
+.closing-section {
+    background: var(--black);
+    color: white;
+}
+
+.closing-car {
+    font-size: 75px;
+    margin-bottom: 15px;
+    animation: carBounce 2s infinite;
+}
+
+.closing-section h2 {
+    font-size: 30px;
+    color: var(--yellow);
+    margin-bottom: 15px;
+}
+
+.closing-section p {
+    line-height: 1.8;
+}
+
+.studio-name {
+    margin-top: 35px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: var(--yellow);
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+    section {
+        padding: 60px 18px;
+    }
+
+    .opening h1 {
+        font-size: 52px;
+    }
+
+    .countdown-box {
+        width: 68px;
+    }
+
+    .gallery-photo {
+        width: 105px;
+        height: 135px;
+    }
+
+    .countdown-section h2,
+    .greeting-section h2,
+    .parents-section h2,
+    .gallery-section h2,
+    .wishes-section h2,
+    .location-section h2 {
+        font-size: 29px;
+    }
+}
+/* ANIMASI MOBIL BALAP */
+.race-car-image {
+    display: block;
+    width: 280px;
+    max-width: 85%;
+    height: auto;
+    margin: 30px auto;
+    object-fit: contain;
+    animation: carFloat 2.5s ease-in-out infinite;
+}
+
+@keyframes carFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-18px);
+    }
+}
+.hbd-title {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 38px;
+    color: #FFD34E;
+    text-shadow: 3px 3px 0 #A91F25;
+    margin: 10px 0;
+}
+/* COVER 1 LAYAR */
+.opening {
+    min-height: 100vh;
+    height: 100svh;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    padding: 15px;
+}
+
+.opening h1 {
+    margin: 8px 0;
+}
+
+.hbd-title {
+    margin: 5px 0;
+    font-size: 32px;
+}
+
+.race-car-image {
+    width: 230px;
+    max-width: 70%;
+    margin: 12px auto;
+}
+
+.open-button {
+    margin-top: 10px;
+}
+.champion-photo {
+    display: block;
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: 12px auto;
+}
